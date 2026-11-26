@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URBAN PILCHAS</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>URBAN PILCHAS</h1>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="zapas.html">Zapas</a>
+            <a href="soporte.html">Gorras</a>
+        </nav>
+
+        <button id="abrir-carrito">
+            🛒 Carrito (<span id="contador">0</span>)
+        </button>
+    </header>
+
+    <h2 class="titulo">CATÁLOGO DE CONJUNTOS</h2>
+
+    <main>
+
+        <div class="card">
+            <div class="card-titulo">
+                <h2>AFA 2013</h2>
+            </div>
+            <div class="img">
+                <img src="afa_2013-removebg-preview.png" alt="AFA 2013">
+            </div>
+            <div class="card-info">
+                <p class="vendido">VENDIDO</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-titulo">
+                <h2>LYON BORDO</h2>
+            </div>
+            <div class="img">
+                <img src="lyion_bordo-removebg-preview.png" alt="Lyon Bordo">
+            </div>
+            <div class="card-info">
+                <p class="disponible">DISPONIBLE</p>
+                <p class="precio">$25.000</p>
+                <button class="agregar" data-id="1">AGREGAR AL CARRITO</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-titulo">
+                <h2>LYON AZUL</h2>
+            </div>
+            <div class="img">
+                <img src="azul_lyion-removebg-preview.png" alt="Lyon Azul">
+            </div>
+            <div class="card-info">
+                <p class="disponible">DISPONIBLE</p>
+                <p class="precio">$25.000</p>
+                <button class="agregar" data-id="2">AGREGAR AL CARRITO</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-titulo">
+                <h2>SST NEGRA</h2>
+            </div>
+            <div class="img">
+                <img src="negra_sst-removebg-preview.png" alt="SST Negra">
+            </div>
+            <div class="card-info">
+                <p class="vendido">VENDIDO</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-titulo">
+                <h2>ADIDAS JEREMY</h2>
+            </div>
+            <div class="img">
+                <img src="jeremy-removebg-preview.png" alt="Adidas Jeremy">
+            </div>
+            <div class="card-info">
+                <p class="vendido">VENDIDO</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-titulo">
+                <h2>U. DE CHILE 2013</h2>
+            </div>
+            <div class="img">
+                <img src="u_2013-removebg-preview.png" alt="U. de Chile 2013">
+            </div>
+            <div class="card-info">
+                <p class="vendido">VENDIDO</p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FONDO OSCURO -->
+    <div id="fondo-carrito"></div>
+
+    <!-- CARRITO -->
+    <section id="carrito">
+
+        <div class="carrito-header">
+            <h2>MI CARRITO</h2>
+            <button id="cerrar-carrito">✕</button>
+        </div>
+
+        <div id="lista-carrito">
+            <p>Tu carrito está vacío.</p>
+        </div>
+
+        <div class="carrito-footer">
+            <h3>TOTAL: <span id="total">$0</span></h3>
+            <button id="finalizar">FINALIZAR COMPRA</button>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>URBAN PILCHAS © 2026</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URBAN PILCHAS - Gorras</title>
+
+    <link rel="stylesheet" href="estilo.css">
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>URBAN PILCHAS</h1>
+
+        <nav>
+            <a href="index.html">inicio</a>
+            <a href="zapas.html">zapas</a>
+            <a href="soporte.html">gorras</a>
+        </nav>
+
+        <button id="abrir-carrito">
+            🛒 Carrito (<span id="contador">0</span>)
+        </button>
+    </header>
+
+    <h2 class="titulo">CATÁLOGO DE GORRAS</h2>
+
+    <main>
+
+        <!-- GORRA 1 -->
+        <div class="card">
+            <div class="card-titulo">
+                <h2>NIKE SB</h2>
+            </div>
+
+            <div class="img">
+                <img src="nike_sb-removebg-preview.png" alt="Nike SB">
+            </div>
+
+            <div class="card-info">
+                <p class="vendido">VENDIDO</p>
+            </div>
+        </div>
+
+        <!-- GORRA 2 -->
+        <div class="card">
+            <div class="card-titulo">
+                <h2>JORDAN CHAPITA</h2>
+            </div>
+
+            <div class="img">
+                <img src="jordan-removebg-preview.png" alt="Jordan Chapita">
+            </div>
+
+            <div class="card-info">
+                <p class="disponible">DISPONIBLE</p>
+                <p class="precio">$15.000</p>
+
+                <button class="agregar" data-id="3">
+                    AGREGAR AL CARRITO
+                </button>
+            </div>
+        </div>
+
+        <!-- GORRA 3 -->
+        <div class="card">
+            <div class="card-titulo">
+                <h2>ADIDAS 3 LINEAS</h2>
+            </div>
+
+            <div class="img">
+                <img src="adidas_3_lineas-removebg-preview.png" alt="Adidas 3 líneas">
+            </div>
+
+            <div class="card-info">
+                <p class="disponible">DISPONIBLE</p>
+                <p class="precio">$15.000</p>
+
+                <button class="agregar" data-id="4">
+                    AGREGAR AL CARRITO
+                </button>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FONDO OSCURO -->
+    <div id="fondo-carrito"></div>
+
+    <!-- CARRITO -->
+    <section id="carrito">
+
+        <div class="carrito-header">
+            <h2>MI CARRITO</h2>
+            <button id="cerrar-carrito">✕</button>
+        </div>
+
+        <div id="lista-carrito">
+            <p>Tu carrito está vacío.</p>
+        </div>
+
+        <div class="carrito-footer">
+            <h3>TOTAL: <span id="total">$0</span></h3>
+            <button id="finalizar">FINALIZAR COMPRA</button>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>URBAN PILCHAS © 2026</p>
+    </footer>
+
+</body>
+</html>
